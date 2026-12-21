@@ -17,8 +17,8 @@ resume_title:                   "AI 엔지니어"
 resume_contact_email:           "heyyjjj@gmail.com"
 
 # the next two items are used for schema itemprops in _layouts/resume.html
-resume_contact_telephone:       "01053730374"
-resume_contact_address:         "."
+resume_contact_telephone:       ""
+resume_contact_address:         ""
 
 resume_header_contact_info:     ". • 01053730374 • heyyjjj@gmail.com"
 display_header_contact_info:    "true"
