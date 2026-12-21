@@ -3,7 +3,7 @@
 
 - project: "Diffusion 기반 360° 파노라마 이미지 생성 및 품질 개선"
   role: "AI Research & Development"
-  duration: "2023.11 &mdash; 2023.12"
+  duration: "2023.01 &mdash; 2023.12"
   # url: "#"
   description: |
     <strong>프로젝트 목적</strong><br>
@@ -53,7 +53,7 @@
 
 - project: "Zero-1-to-3 기반 가구 이미지 Novel View Synthesis 모델 개발"
   role: "AI Research & Development"
-  duration: "2024.01 &mdash; 2024.02"
+  duration: "2024.01 &mdash; 2024.12"
   # url: "#"
   description: |
     <strong>프로젝트 목적</strong><br>
