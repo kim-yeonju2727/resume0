@@ -40,6 +40,10 @@
       <li>Equirectangular 이미지에 직접 Inpainting을 적용할 경우 발생하는 왜곡 및 경계 불연속 문제 분석</li>
       <li>바닥·천장 영역을 Perspective View로 변환한 후 Inpainting을 적용하고 파노라마에 재투영하는 방식 구현</li>
       <li>시야각과 마스크 영역을 조정하여 생성 영역의 경계 균열 개선</li>
+      <figure>
+        <img src="images/panorama-pipeline.svg" alt="파노라마 후처리 파이프라인">
+        <figcaption>Perspective Projection 기반 파노라마 후처리 파이프라인</figcaption>
+      </figure>
     </ul>
 
     <strong>주요 성과</strong>
