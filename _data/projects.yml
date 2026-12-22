@@ -41,7 +41,7 @@
       <li>바닥·천장 영역을 Perspective View로 변환한 후 Inpainting을 적용하고 파노라마에 재투영하는 방식 구현</li>
       <li>시야각과 마스크 영역을 조정하여 생성 영역의 경계 균열 개선</li>
       <figure>
-        <img src="images/panorama-pipeline.svg" alt="파노라마 후처리 파이프라인">
+        <img src="images\project1_1.svg" alt="파노라마 후처리 파이프라인">
         <figcaption>Perspective Projection 기반 파노라마 후처리 파이프라인</figcaption>
       </figure>
     </ul>
